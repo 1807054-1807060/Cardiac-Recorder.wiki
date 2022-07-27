@@ -15,7 +15,7 @@
 2.Story boarding<br>
 3.Show activity design & implementation <br>
 4.Flag functionality added<br>
-5.unit test(RoboElectric library)<br>
+5.unit test(Roboelectric library - insert-update-delete)<br>
 6.JavaDoc<br>
 7.git wiki<br>
 8.continue integration<br>
