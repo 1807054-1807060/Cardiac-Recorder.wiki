@@ -13,3 +13,5 @@
 ### [UML Diagram](https://github.com/1807054-1807060/Cardiac-Recorder/blob/master/UML/UML-Diagram.pdf)
 
 ### [UI Mockups](https://github.com/1807054-1807060/Cardiac-Recorder/wiki/UI-Mockups)
+
+### [Javadoc](https://github.com/1807054-1807060/Cardiac-Recorder/tree/master/JavaDoc)
