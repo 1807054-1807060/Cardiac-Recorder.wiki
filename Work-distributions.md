@@ -17,5 +17,6 @@
 4.Flag functionality added<br>
 5.unit test(Roboelectric library - insert-update-delete)<br>
 6.JavaDoc<br>
-7.git wiki<br>
-8.continue integration<br>
+7.Git wiki<br>
+8.Continue integration<br>
+9.Hosting javadoc on github<br>
