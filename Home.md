@@ -14,4 +14,4 @@
 
 ### [UI Mockups](https://github.com/1807054-1807060/Cardiac-Recorder/wiki/UI-Mockups)
 
-### [Javadoc](https://github.com/1807054-1807060/Cardiac-Recorder/tree/master/JavaDoc)
+### [Javadoc](https://1807054-1807060.github.io/Cardiac-Recorder/com/example/cardiacrecorder/datetime/package-summary.html)
